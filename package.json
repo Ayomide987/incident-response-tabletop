@@ -1,0 +1,1 @@
+{"description":"Lab project: incident response tabletop simulator — 3 fictional scenarios, NIST SP 800-61 phases, scoring rubric, after-action reports.","engines":{"node":">=18"},"name":"incident-response-tabletop","private":true,"scripts":{"start":"node server.js","test":"node tests/run-tests.js"},"version":"1.0.0"}

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Incident Response Tabletop Simulator — Lab</title>
+<meta name="description" content="Fictional incident response tabletop exercises with NIST SP 800-61 phases, scoring rubric and after-action reports. Lab project by Ayomide Titus Alonge.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <p class="badge">LAB PROJECT · FICTIONAL SCENARIOS</p>
+  <h1>Incident Response Tabletop Simulator</h1>
+  <p>Rehearse the worst day before it happens. Three fictional scenarios, timed injects, hard decisions, a scoring rubric, and an after-action report you can take into the next planning meeting.</p>
+  <p class="meta">Framework: NIST SP 800-61 lifecycle · Author: Ayomide Titus Alonge, Ibadan, Nigeria</p>
+</header>
+
+<main>
+  <section aria-labelledby="pick">
+    <h2 id="pick">1. Pick a scenario</h2>
+    <div id="scenarios" class="grid"></div>
+  </section>
+
+  <section id="exercise" aria-labelledby="exercise-title" hidden>
+    <h2 id="exercise-title">2. Exercise</h2>
+    <div class="panel">
+      <div class="row"><strong id="scenario-name"></strong><span id="clock" class="pill"></span><span id="phase" class="pill"></span></div>
+      <div class="progress" aria-hidden="true"><div id="bar"></div></div>
+      <h3 id="inject-title"></h3>
+      <p id="inject-prompt"></p>
+      <div id="choices" class="choices"></div>
+      <div id="feedback" class="feedback" hidden></div>
+      <button id="next" type="button" hidden>Next inject →</button>
+    </div>
+  </section>
+
+  <section id="results" aria-labelledby="results-title" hidden>
+    <h2 id="results-title">3. Results &amp; after-action report</h2>
+    <div class="panel">
+      <p id="overall" class="overall"></p>
+      <div id="scores"></div>
+      <div id="gaps"></div>
+      <div class="row">
+        <button id="download" type="button">Download after-action report (.md)</button>
+        <button id="restart" type="button">Run another scenario</button>
+      </div>
+      <details><summary>Preview report</summary><pre id="report"></pre></details>
+    </div>
+  </section>
+
+  <section aria-labelledby="playbooks">
+    <h2 id="playbooks">Playbook library</h2>
+    <p>One page per scenario: first hour, roles, communications, and the pitfalls that turn incidents into crises.</p>
+    <div id="playbook-list" class="grid"></div>
+  </section>
+</main>
+
+<footer>
+  <p>Fictional exercise material for training. Regulatory references (e.g. NDPA) are discussion prompts, not legal advice.</p>
+</footer>
+
+<script src="src/scenarios.js"></script>
+<script src="src/engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+node_modules/
+*.log
+.DS_Store
+after-action-*.md
+!examples/sample-after-action.md
